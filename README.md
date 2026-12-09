@@ -22,6 +22,10 @@ python3 -m http.server 5178   # preview at http://localhost:5178
 
 Full-screen photo slider (`heroSlider` in `app.js`): six photos rotate every 6.5s and each slide has its own eyebrow, heading and line of text (slide 1 holds the page's only H1). Slide 1 is `kochi-metro-city-skyline.webp`, a free Unsplash photo of Kochi Metro and the city (unsplash.com/photos/DQz0Q9OSycY, Unsplash licence, no credit required). Slides 2 to 6 are RAG Biz HQ photos, each captioned as Dubai. Swap slide 1 for RAG's own Kochi photo once it exists.
 
+## In the news
+
+The "In the news" block (`#in-the-news`, after the Kerala section) features The Hindu's report of 22 July 2026 on Kerala's GCC Feasibility Report. It shows the headline, a short summary in our own words and a link to the article. It uses no publisher logo or photo. To add another article, copy the dark card.
+
 ## Forms
 
 One form component (`<template id="tpl-lead-form">`) is cloned into two places: the final CTA block (`#estimate`) and the popup. The hero has no form; its button opens the popup. Every link to `#estimate` opens the popup instead of scrolling (the plain link still works without JavaScript). The popup also opens by itself 3 seconds after every page load, then again 60 seconds after each time it is closed. It stops once the visitor sends a form, and it waits if the visitor is typing in a form or the bottom form is on screen. To change the timing, edit `scheduleAuto(3000)` in `page.init()` and `scheduleAuto(60000)` in `closeModal()` in `app.js`. The `form_location` value is `footer` or `popup`.
@@ -31,7 +35,7 @@ One form component (`<template id="tpl-lead-form">`) is cloned into two places: 
 1. **Images:** the three Kerala CM photos (`kerala-cm-*`) are the 1280 × 1600 originals, with `-640` sizes, and the OG image (`og-kerala-cm-vd-satheesan-with-rassal-ahmed.jpg`, 1200 × 630) is cut from the first one. The Calicut ribbon-cutting photo is the 1600 × 1066 original (with a `-960` size). `calicut-centre-address-to-team.webp` is still upscaled from the brief PDF thumbnail: replace it with the original, exported as WebP with the **same filename**.
 2. **Form endpoint:** set `formEndpoint` in `assets/js/app.js` (CONFIG). It is empty now, so the form runs in demo mode: it logs the payload and shows the thank-you message.
 3. **reCAPTCHA v3:** set `recaptchaSiteKey` and load the reCAPTCHA script in `<head>`.
-4. **GTM:** paste the site container snippet where marked in `<head>`. Events pushed: `generate_lead`, `whatsapp_click`, `cta_click`, `form_start`, `faq_open`, `video_play`, `scroll_depth`, `popup_open` (with `trigger`), `virtual_pageview` (thank-you path).
+4. **GTM:** paste the site container snippet where marked in `<head>`. Events pushed: `generate_lead`, `whatsapp_click`, `cta_click`, `form_start`, `faq_open`, `video_play`, `scroll_depth`, `popup_open` (with `trigger`), `news_click` (with `source`), `virtual_pageview` (thank-you path).
 5. **[CONFIRM] items from section 11 of the brief:** Kochi photos, Google rating, full Kochi address, reply time (fallback copy "Our team will contact you shortly." is used).
 
 ## Motion
