@@ -393,7 +393,7 @@
       </div>
     </section>
 
-    <!-- ============ IN THE NEWS (press clipping: publisher logo, headline, our summary, link to the article) ============ -->
+    <!-- ============ IN THE NEWS (press clippings: publisher logo, headline, our summary, link to the article) ============ -->
     <section id="in-the-news" class="section bg-light">
       <div class="container-site">
         <div class="grid gap-6 lg:grid-cols-12 lg:items-end">
@@ -401,49 +401,61 @@
             <p class="eyebrow reveal">In the news</p>
             <h2 class="h2 reveal mt-4">Kerala Has a Plan to Win <span class="text-gold-grad">More GCCs</span></h2>
           </div>
-          <p class="lead reveal max-w-prose lg:col-span-5 lg:pb-1">The state now has a written roadmap for global capability centres. Here is what the press reported.</p>
+          <p class="lead reveal max-w-prose lg:col-span-5 lg:pb-1">Kerala now has a written GCC roadmap and a soft-landing plan for new centres. Here is what the press reported.</p>
         </div>
 
-        <div class="mt-12 grid gap-5 lg:mt-16 lg:grid-cols-12 lg:gap-6">
-          <!-- Clipping -->
-          <article class="news-clip reveal group relative lg:col-span-7">
-            <a href="https://www.thehindu.com/news/national/kerala/kerala-eyes-major-gcc-investments-with-new-strategic-roadmap/article71250001.ece" target="_blank" rel="noopener" @click="ragTrack('news_click', { source: 'the_hindu' })" class="block h-full rounded-card bg-white p-6 text-[#161615] shadow-card ring-1 ring-navy/[.06] transition duration-500 hover:-translate-y-1 hover:shadow-[0_30px_60px_-24px_rgba(0,16,36,.3)] sm:p-9 lg:p-11">
-              <span class="sr-only">Read the article on The Hindu (opens in a new tab): </span>
-              <!-- Masthead -->
-              <div class="flex items-end justify-between gap-4">
-                <img src="assets/img/the-hindu-logo.svg" alt="The Hindu" width="660" height="62" class="h-[18px] w-auto sm:h-6 lg:h-[26px]">
-                <span class="hidden shrink-0 text-[11px] font-semibold uppercase tracking-[0.16em] text-[#161615]/55 sm:block">News · Kerala</span>
+        <div class="mt-12 grid gap-5 lg:mt-16 lg:grid-cols-2 lg:gap-6">
+          <article class="reveal group relative">
+            <a href="https://www.newindianexpress.com/states/kerala/2026/Nov/23/keralam-to-attract-global-capability-centres-with-dedicated-platform" target="_blank" rel="noopener" @click="ragTrack('news_click', { source: 'new_indian_express' })" class="flex h-full flex-col rounded-card bg-white p-6 text-[#161615] shadow-card ring-1 ring-navy/[.06] transition duration-500 hover:-translate-y-1 hover:shadow-[0_30px_60px_-24px_rgba(0,16,36,.3)] sm:p-9">
+              <span class="sr-only">Read the article on The New Indian Express (opens in a new tab): </span>
+              <div class="flex h-8 items-center justify-between gap-4 sm:h-10">
+                <img src="assets/img/the-new-indian-express-logo.webp" alt="The New Indian Express" width="1063" height="173" loading="lazy" class="h-8 sm:h-10 w-auto">
+                <span class="hidden shrink-0 text-[11px] font-semibold uppercase tracking-[0.16em] text-[#161615]/55 sm:block">States · Kerala</span>
               </div>
-              <div class="mt-4 border-t-[3px] border-double border-[#161615]/80 pt-px" aria-hidden="true"></div>
-              <div class="border-t border-[#161615]/25"></div>
-
-              <p class="mt-5 text-[11px] font-semibold uppercase tracking-[0.16em] text-[#161615]/60 sm:text-xs">Thiruvananthapuram <span class="mx-1.5 text-gold-dark">·</span> <time datetime="2026-07-22" class="whitespace-nowrap">July 22, 2026</time> <span class="mx-1.5 text-gold-dark">·</span> The Hindu Bureau</p>
-              <h3 class="news-serif mt-4 text-[26px] font-bold leading-[1.15] tracking-[-0.01em] text-[#161615] sm:text-[34px] lg:text-[40px]">Kerala eyes major GCC investments with new strategic roadmap</h3>
-              <p class="news-serif news-drop mt-6 text-[16px] leading-[1.7] text-[#161615]/80 sm:text-[17px]">Kerala IT has published a GCC Feasibility Report: a plan to make the state one of India's most preferred places for global capability centres. Industries Minister P. K. Kunhalikutty released it at Technopark, during the Kerala GCC Outlook 2026 conclave.</p>
-
-              <div class="mt-8 flex flex-wrap items-center justify-between gap-4 border-t border-[#161615]/15 pt-6">
-                <span class="inline-flex items-center gap-2 text-[14px] font-bold text-navy transition group-hover:text-gold-dark">
-                  <span>Read <span class="hidden sm:inline">the full article </span>on thehindu.com</span>
-                  <svg class="h-4 w-4 transition group-hover:-translate-y-0.5 group-hover:translate-x-0.5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><use href="#i-external"/></svg>
-                </span>
+              <div class="mt-4 border-t-[3px] border-double border-[#161615]/80" aria-hidden="true"></div>
+              <p class="mt-5 text-[11px] font-semibold uppercase tracking-[0.16em] text-[#161615]/60 sm:text-xs">Kochi <span class="mx-1.5 text-gold-dark">·</span> <time datetime="2026-11-23" class="whitespace-nowrap">November 23, 2026</time> <span class="mx-1.5 text-gold-dark">·</span> <span class="whitespace-nowrap">Anu Kuruvilla</span></p>
+              <h3 class="news-serif mt-4 text-[25px] font-bold leading-[1.15] tracking-[-0.01em] text-[#161615] sm:text-[30px] xl:text-[33px]">Keralam to attract global capability centres with dedicated platform</h3>
+              <p class="news-serif news-drop mt-5 text-[16px] leading-[1.7] text-[#161615]/80">Kerala is now actively marketing itself as a GCC destination, as global companies look beyond India's big metros. Its GCC Boilerplate gives new centres a soft landing, with ready infrastructure, joined-up services and a government facilitation team. Advisers see Kochi, Thiruvananthapuram and Kozhikode as the state's three GCC hubs.</p>
+              <div class="mt-auto pt-8"><div class="flex flex-wrap items-center justify-between gap-4 border-t border-[#161615]/15 pt-6">
+                <span class="inline-flex items-center gap-2 text-[14px] font-bold text-navy transition group-hover:text-gold-dark"><span>Read on newindianexpress.com</span><svg class="h-4 w-4 transition group-hover:-translate-y-0.5 group-hover:translate-x-0.5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><use href="#i-external"/></svg></span>
                 <span class="text-[12px] font-medium text-[#161615]/45">Summary by RAG</span>
-              </div>
+              </div></div>
             </a>
           </article>
+          <article class="reveal group relative" style="--d:.12s">
+            <a href="https://www.thehindu.com/news/national/kerala/kerala-eyes-major-gcc-investments-with-new-strategic-roadmap/article71250001.ece" target="_blank" rel="noopener" @click="ragTrack('news_click', { source: 'the_hindu' })" class="flex h-full flex-col rounded-card bg-white p-6 text-[#161615] shadow-card ring-1 ring-navy/[.06] transition duration-500 hover:-translate-y-1 hover:shadow-[0_30px_60px_-24px_rgba(0,16,36,.3)] sm:p-9">
+              <span class="sr-only">Read the article on The Hindu (opens in a new tab): </span>
+              <div class="flex h-8 items-center justify-between gap-4 sm:h-10">
+                <img src="assets/img/the-hindu-logo.svg" alt="The Hindu" width="660" height="62" loading="lazy" class="h-[18px] sm:h-[22px] w-auto">
+                <span class="hidden shrink-0 text-[11px] font-semibold uppercase tracking-[0.16em] text-[#161615]/55 sm:block">News · Kerala</span>
+              </div>
+              <div class="mt-4 border-t-[3px] border-double border-[#161615]/80" aria-hidden="true"></div>
+              <p class="mt-5 text-[11px] font-semibold uppercase tracking-[0.16em] text-[#161615]/60 sm:text-xs">Thiruvananthapuram <span class="mx-1.5 text-gold-dark">·</span> <time datetime="2026-07-22" class="whitespace-nowrap">July 22, 2026</time> <span class="mx-1.5 text-gold-dark">·</span> <span class="whitespace-nowrap">The Hindu Bureau</span></p>
+              <h3 class="news-serif mt-4 text-[25px] font-bold leading-[1.15] tracking-[-0.01em] text-[#161615] sm:text-[30px] xl:text-[33px]">Kerala eyes major GCC investments with new strategic roadmap</h3>
+              <p class="news-serif news-drop mt-5 text-[16px] leading-[1.7] text-[#161615]/80">Kerala IT has published a GCC Feasibility Report: a plan to make the state one of India's most preferred places for global capability centres. Industries Minister P. K. Kunhalikutty released it at Technopark, during the Kerala GCC Outlook 2026 conclave.</p>
+              <div class="mt-auto pt-8"><div class="flex flex-wrap items-center justify-between gap-4 border-t border-[#161615]/15 pt-6">
+                <span class="inline-flex items-center gap-2 text-[14px] font-bold text-navy transition group-hover:text-gold-dark"><span>Read on thehindu.com</span><svg class="h-4 w-4 transition group-hover:-translate-y-0.5 group-hover:translate-x-0.5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><use href="#i-external"/></svg></span>
+                <span class="text-[12px] font-medium text-[#161615]/45">Summary by RAG</span>
+              </div></div>
+            </a>
+          </article>
+        </div>
 
-          <!-- Key points -->
-          <div class="bg-dark reveal flex flex-col rounded-card p-6 text-white shadow-card sm:p-8 lg:col-span-5" style="--d:.12s">
-            <p class="text-[11px] font-bold uppercase tracking-[0.2em] text-gold">Key points</p>
-            <ul class="mt-5 space-y-5">
-              <li class="flex gap-3.5"><span class="mt-0.5 grid h-6 w-6 shrink-0 place-items-center rounded-full bg-gold/15 text-gold"><svg class="h-3.5 w-3.5" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><use href="#i-check"/></svg></span><p class="text-[15px] leading-relaxed text-white/75"><strong class="text-white">A state roadmap.</strong> The report sets out how Kerala can attract GCC investment from global companies.</p></li>
-              <li class="flex gap-3.5"><span class="mt-0.5 grid h-6 w-6 shrink-0 place-items-center rounded-full bg-gold/15 text-gold"><svg class="h-3.5 w-3.5" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><use href="#i-check"/></svg></span><p class="text-[15px] leading-relaxed text-white/75"><strong class="text-white">Built on talent.</strong> The minister pointed to Kerala's skilled workforce and its long record in IT.</p></li>
-              <li class="flex gap-3.5"><span class="mt-0.5 grid h-6 w-6 shrink-0 place-items-center rounded-full bg-gold/15 text-gold"><svg class="h-3.5 w-3.5" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><use href="#i-check"/></svg></span><p class="text-[15px] leading-relaxed text-white/75"><strong class="text-white">Gaps named openly.</strong> It also lists what the state still has to improve to compete.</p></li>
-            </ul>
-            <div class="mt-8 border-t border-white/10 pt-6 lg:mt-auto">
-              <p class="text-[15px] leading-relaxed text-white/75"><strong class="text-white">What it means for you:</strong> RAG already runs centres in Kochi and Calicut, so you can start your Kerala GCC now.</p>
-              <a href="#estimate" data-track="estimate" data-location="in_the_news" class="btn-gold mt-5">Get a free cost estimate <svg class="h-4 w-4" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+        <!-- Key points from both articles -->
+        <div class="bg-dark reveal mt-5 rounded-card p-6 text-white shadow-card sm:p-8 lg:mt-6 lg:p-10">
+          <div class="flex flex-col gap-6 lg:flex-row lg:items-end lg:justify-between">
+            <div class="max-w-2xl">
+              <p class="text-[11px] font-bold uppercase tracking-[0.2em] text-gold">Key points</p>
+              <p class="mt-3 text-[17px] leading-relaxed text-white/80 md:text-lg"><strong class="text-white">What it means for you:</strong> run your team from the Gulf and build it in Kochi, the route the press describes. RAG already runs centres in Kochi and Calicut.</p>
             </div>
+            <a href="#estimate" data-track="estimate" data-location="in_the_news" class="btn-gold shrink-0 self-start lg:self-auto">Get a free cost estimate <svg class="h-4 w-4" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><use href="#i-arrow"/></svg></a>
           </div>
+          <ul class="mt-8 grid gap-6 border-t border-white/10 pt-8 sm:grid-cols-2 lg:grid-cols-4">
+              <li class="flex gap-3.5"><span class="mt-0.5 grid h-6 w-6 shrink-0 place-items-center rounded-full bg-gold/15 text-gold"><svg class="h-3.5 w-3.5" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><use href="#i-check"/></svg></span><div><p class="text-[15px] leading-relaxed text-white/75"><strong class="text-white">A state roadmap.</strong> A GCC feasibility report sets out how Kerala can attract global companies.</p><p class="mt-1.5 text-[11px] font-semibold uppercase tracking-[0.14em] text-gold/70">The Hindu</p></div></li>
+              <li class="flex gap-3.5"><span class="mt-0.5 grid h-6 w-6 shrink-0 place-items-center rounded-full bg-gold/15 text-gold"><svg class="h-3.5 w-3.5" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><use href="#i-check"/></svg></span><div><p class="text-[15px] leading-relaxed text-white/75"><strong class="text-white">Ready to land.</strong> The GCC Boilerplate offers ready offices, joined-up services and a government team.</p><p class="mt-1.5 text-[11px] font-semibold uppercase tracking-[0.14em] text-gold/70">New Indian Express</p></div></li>
+              <li class="flex gap-3.5"><span class="mt-0.5 grid h-6 w-6 shrink-0 place-items-center rounded-full bg-gold/15 text-gold"><svg class="h-3.5 w-3.5" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><use href="#i-check"/></svg></span><div><p class="text-[15px] leading-relaxed text-white/75"><strong class="text-white">Kochi for global business.</strong> Advisers see Kochi as the state's hub for global business and digital work.</p><p class="mt-1.5 text-[11px] font-semibold uppercase tracking-[0.14em] text-gold/70">New Indian Express</p></div></li>
+              <li class="flex gap-3.5"><span class="mt-0.5 grid h-6 w-6 shrink-0 place-items-center rounded-full bg-gold/15 text-gold"><svg class="h-3.5 w-3.5" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><use href="#i-check"/></svg></span><div><p class="text-[15px] leading-relaxed text-white/75"><strong class="text-white">The Gulf is the opportunity.</strong> The Middle East is named one of Kerala's most under-used GCC markets.</p><p class="mt-1.5 text-[11px] font-semibold uppercase tracking-[0.14em] text-gold/70">New Indian Express</p></div></li>
+          </ul>
         </div>
       </div>
     </section>

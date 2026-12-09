@@ -24,7 +24,7 @@ Full-screen photo slider (`heroSlider` in `app.js`): six photos rotate every 6.5
 
 ## In the news
 
-The "In the news" block (`#in-the-news`, after the Kerala section) features The Hindu's report of 22 July 2026 on Kerala's GCC Feasibility Report. It is styled as a press clipping: The Hindu's logo (`assets/img/the-hindu-logo.svg`, from thehindu.com), dateline, headline, a short summary in our own words, and a link to the article. No article photo is used. To add another article, copy the clipping card.
+The "In the news" block (`#in-the-news`, after the Kerala section) shows two press clippings, newest first: The New Indian Express (23 Nov 2026) and The Hindu (22 July 2026). Each card has the paper's logo (`assets/img/the-new-indian-express-logo.webp`, `assets/img/the-hindu-logo.svg`, both taken from the papers' own sites), dateline, headline, a short summary in our own words and a link to the article. No article photos are used. A navy card below lists key points from both. To add an article, copy a clipping card.
 
 ## Forms
 
