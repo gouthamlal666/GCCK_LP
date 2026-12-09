@@ -24,7 +24,7 @@ Full-screen photo slider (`heroSlider` in `app.js`): six photos rotate every 6.5
 
 ## In the news
 
-The "In the news" block (`#in-the-news`, after the Kerala section) features The Hindu's report of 22 July 2026 on Kerala's GCC Feasibility Report. It shows the headline, a short summary in our own words and a link to the article. It uses no publisher logo or photo. To add another article, copy the dark card.
+The "In the news" block (`#in-the-news`, after the Kerala section) features The Hindu's report of 22 July 2026 on Kerala's GCC Feasibility Report. It is styled as a press clipping: The Hindu's logo (`assets/img/the-hindu-logo.svg`, from thehindu.com), dateline, headline, a short summary in our own words, and a link to the article. No article photo is used. To add another article, copy the clipping card.
 
 ## Forms
 

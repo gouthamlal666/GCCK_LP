@@ -178,3 +178,7 @@
   .shine-loop::after { animation: none; }
   .reveal { filter: none; }
 }
+
+/* News clipping: newspaper serif and drop cap */
+.news-serif { font-family: Georgia, 'Times New Roman', Times, serif; }
+.news-drop::first-letter { float: left; font-size: 3.4em; line-height: .82; font-weight: 700; padding: .06em .1em 0 0; color: #161615; }
