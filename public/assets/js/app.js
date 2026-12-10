@@ -4,8 +4,9 @@
 
   /* ---------- Config: fill these in before launch ---------- */
   var CONFIG = {
-    // POST endpoint for leads (CRM / mail handler). Empty = demo mode (logs and shows thank-you).
-    formEndpoint: '',
+    // POST endpoint for leads: the Laravel route that saves them to the database (see routes/web.php).
+    // Empty = demo mode (logs and shows thank-you).
+    formEndpoint: '/leads',
     // reCAPTCHA v3 site key. Empty = skipped. Load the reCAPTCHA script in <head> when set.
     recaptchaSiteKey: '',
     thankYouPath: '/services/global-capability-centre-kochi/thank-you/',
@@ -233,7 +234,12 @@
             }
             if (CONFIG.formEndpoint) {
               var r = await fetch(CONFIG.formEndpoint, {
-                method: 'POST', headers: { 'Content-Type': 'application/json', Accept: 'application/json' },
+                method: 'POST', credentials: 'same-origin',
+                headers: {
+                  'Content-Type': 'application/json', Accept: 'application/json',
+                  'X-Requested-With': 'XMLHttpRequest',
+                  'X-CSRF-TOKEN': (document.querySelector('meta[name="csrf-token"]') || {}).content || '',
+                },
                 body: JSON.stringify(payload),
               });
               if (!r.ok) throw new Error('HTTP ' + r.status);

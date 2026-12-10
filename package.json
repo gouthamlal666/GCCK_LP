@@ -2,10 +2,10 @@
   "name": "rag-gcc-kochi-landing",
   "private": true,
   "version": "1.0.0",
-  "description": "RAG Holdings · Global Capability Centre in Kochi landing page",
+  "description": "RAG Holdings · Global Capability Centre in Kochi: landing page and admin (TALL stack)",
   "scripts": {
-    "build": "tailwindcss -i ./src/input.css -o ./assets/css/app.css --minify",
-    "dev": "tailwindcss -i ./src/input.css -o ./assets/css/app.css --watch"
+    "build": "tailwindcss -i ./resources/css/input.css -o ./public/assets/css/app.css --minify",
+    "dev": "tailwindcss -i ./resources/css/input.css -o ./public/assets/css/app.css --watch"
   },
   "devDependencies": {
     "@tailwindcss/forms": "^0.5.9",

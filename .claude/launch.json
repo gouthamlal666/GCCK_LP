@@ -1,6 +1,6 @@
 {
   "version": "0.0.1",
   "configurations": [
-    { "name": "gcc-lp", "runtimeExecutable": "python3", "runtimeArgs": ["-m", "http.server", "5178"], "port": 5178 }
+    { "name": "gcc-lp", "runtimeExecutable": "php", "runtimeArgs": ["artisan", "serve", "--host=127.0.0.1", "--port=8000"], "port": 8000 }
   ]
 }

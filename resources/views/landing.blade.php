@@ -1,3 +1,5 @@
+{{-- Landing page: plain HTML inside a verbatim block, so Alpine syntax is never read as Blade. --}}
+@verbatim
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -8,6 +10,9 @@
   <meta name="robots" content="index, follow">
   <link rel="canonical" href="https://www.ragroup.ae/services/global-capability-centre-kochi/">
   <meta name="theme-color" content="#001024">
+@endverbatim
+  <meta name="csrf-token" content="{{ csrf_token() }}">
+@verbatim
 
   <!-- Open Graph / social -->
   <meta property="og:type" content="website">
@@ -1242,3 +1247,4 @@
   </script>
 </body>
 </html>
+@endverbatim
